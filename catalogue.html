@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      
+        #button1{
+            background-color: rgb(25, 25, 212);
+            border-radius: 5px ;
+            
+        }
+           #button2{
+            background-color: rgb(25, 25, 212);
+            border-radius: 5px ;
+            
+        }
+           #button3{
+            background-color: rgb(25, 25, 212);
+            border-radius: 5px ;
+           }
+           table{
+            margin-left: 450px;
+            margin-top: 50px;
+           }
+           h1{
+          margin-left: 560px;
+           }
+    
+        #back{
+            text-decoration: none;
+        }
+        #back:hover{
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+   <a href="Home.html" id="back">Back to Home</a>
+    
+    <br><br><br>
+    <h1>Book Catalogue</h1>
+    <table border="1"  cellspacing="2">
+        <tr>
+        <th>Book Name</th>
+        <th>Author</th>
+        <th>Image</th>
+        <th>Price</th>
+        <th>Buy</th></tr>
+        <tr>
+            <td style="text-align: center;">Data Structure</td>
+            <td style="text-align: center;" >Reema Thareja</td>
+            <td><img src="https://m.media-amazon.com/images/I/51TJe-44yrL.jpg" alt="" width="120px" height="120px"></td>
+            <td>&#8377;450</td>
+            <td><form action=""><button id="button1">Add to chart</button></form></td>
+        </tr>
+
+        <tr>
+            <td style="text-align: center;" >Digital Electronics</td>
+            <td style="text-align: center;" >M Morris Mano</td>
+            <td><img src="https://m.media-amazon.com/images/I/6125ySPlo5L.jpg" alt="" width="120px" height="120px"></td>
+            <td>&#8377;600</td>
+            <td><form action=""><button id="button2">Add to chart</button></form></td>
+        </tr>
+
+        <tr>
+            <td style="text-align: center;" >Thermodynamics</td>
+            <td  style="text-align: center;" >PK Nag</td>
+            <td><img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTkTPff7H2ib83VfZSSmbRAdCr4GLMXWqs90LVjX7hYNqfyqS_a6Z6LvGikDLtJl70zcnduVXQwWlKxp_uKo8dm1gy-iM2fgPIvwwUZpCKqRyViZgLCqIucIQ" width="120px" height="120px"
+                alt=""></td>
+            <td>&#8377;700</td>
+            <td><form action=""><button  id="button3">Add to chart</button></form></td>
+        </tr>
+
+        
+
+
+    </table>
+    
+</body>
+<script>
+    let a=document.querySelector("#button1")
+    a.addEventListener("click",()=>{
+        alert("you have choosed Data Structure Book")
+    })
+       let b=document.querySelector("#button2")
+    b.addEventListener("click",()=>{
+        alert("you have choosed Digital Electronics Book")
+    })
+       let c=document.querySelector("#button3")
+    c.addEventListener("click",()=>{
+        alert("you have choosed Thermodynamics Books")
+    })
+</script>
+</html>

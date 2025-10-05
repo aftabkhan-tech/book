@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body{
+      width: 100%;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: rgb(8, 60, 60);
+    }
+    .con{
+        width:360px ;
+        background-color: white;
+        padding: 30px;
+        border-radius: 10px;
+     
+    }
+    .con label{
+      display: block;
+      margin-bottom: 5px;
+      
+    }
+    .con input{
+      padding: 5px;
+      width: 300px;
+     
+      border-radius: 6px;
+      border: 1px solid rgb(167, 149, 149)
+      ;
+      font-weight: lighter;
+    }
+    .con h1{
+      margin-left: 20px;
+      margin-bottom: 5px;
+      font-size: 30px;
+    }
+#submit{
+ width: 300px;
+ margin-top: 10px;
+ padding: 8px;
+ background-color: blue;
+ border: none;
+ border-radius: 10px;
+ color: white;
+ font-size: large;
+}
+input:focus{
+ box-shadow: 0px 3px 15px rgba(13,115,119,0.5);
+}
+
+  </style>
+</head>
+<body>
+
+  <div class="con">
+    <h1>Registration Form</h1>
+   <form action="index.html"  onsubmit="return say()" >
+   <label for="n1">Usewrname</label>
+   <input type="text" name="" id="n1"  placeholder="enter your">
+   <label for="n2">Mob No</label>
+   <input type="text" name="" id="n2"  placeholder="enter your mob no">
+   <label for="n3">Email</label>
+   <input type="email" name="" id="n3" placeholder="enter email"   >
+   <label for="n4">Password</label>
+   <input type="password" name="" id="n4"  placeholder="enter password">
+   <label for="n5">Confirm Password</label>
+   <input type="password" name="" id="n5" placeholder="enter agian password">
+   <br>
+  <input type="submit" name="" id="submit">
+   </form>
+  </div>
+
+  <script>
+     function say(){
+
+     let a= document.getElementById("n1").value;
+     let b= document.getElementById("n2").value;
+     let c= document.getElementById("n3").value;
+     let d= document.getElementById("n4").value;
+     let e= document.getElementById("n5").value;
+
+     if(a==""||b==""||c==""||d==""||e==""){
+      alert("All feilds are mendatory");
+      return false;
+     }
+     else if(b.length>10 || b.length<10){
+      alert("Please enter 10 digit Mob No");
+      return false;
+     }
+     else if(d!=e){
+      alert("Please enter same password")
+      return false;
+     }
+     else if(isNaN(b)){
+      alert("Only no is allowed")
+      return false;
+     }
+     else if(d.length<8){
+      alert("Password is too short. Password must be greater than 8 charchter")
+      return false;
+     }
+     else if(d==12345678){
+      alert("Password is too weak.Please enter a strong password")
+      return false;
+     }
+     else {
+      return true;
+     }
+     }
+
+  </script>
+</body>
+</html>

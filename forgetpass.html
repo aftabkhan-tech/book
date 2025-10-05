@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+                *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            width: 100%;
+            height: 100vh;
+            background-color: rgba(82, 75, 88, 0.7);
+           
+        }
+        header{
+            width: 100%;
+            height: 90px;
+            background-color: rgb(17, 105, 105);
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+                    footer {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  .login-box{
+        background: #fff;
+      padding: 30px;
+         border-radius: 12px;
+      box-shadow: 0 6px 24px rgba(0,0,0,0.15);
+      width: 100%;
+      max-width: 360px;
+    margin-left: 550px;
+    margin-top: 150px;
+    }
+        .login-box h2 {
+      margin: 0 0 20px;
+      text-align: center;
+      color: #111827;
+    }
+      .login-box label {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 14px;
+      color: #374151;
+    }
+        .login-box input[type="text"],
+    .login-box input[type="password"] {
+      width: 100%;
+      padding: 10px 12px;
+      margin-bottom: 16px;
+      border-radius: 8px;
+      border: 1px solid #d1d5db;
+      font-size: 14px;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+    .login-box input:focus {
+      outline: none;
+      border-color: #2563eb;
+      box-shadow: 0 0 0 3px rgba(37,99,235,0.2);
+    }
+     .login-box #button {
+      width: 100%;
+      padding: 10px;
+      background: #2563eb;
+      border: none;
+      color: #fff;
+      font-size: 15px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+     .login-box #button:hover {
+      background: #1d4ed8;
+    }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Shop Ease</h1>
+    </header>
+    <div class="login-box" >
+        <h2>Login</h2>
+        <form action="login.html"  onsubmit="return data()">
+            <label for="n1">Enter New Password</label>
+            <input type="password" name="" id="n1"  placeholder="enter yor name">
+            <label for="n2">Confirm Password</label>
+            <input type="password" name="" id="n2" placeholder="enter your password">
+           <input type="submit" name="" id="button" value="login">
+            </form>
+            </div>
+
+     <script>
+        function data(){
+
+        
+        let a=document.querySelector("#n1").value;
+        let b=document.querySelector("#n2").value;
+        if(a==""|| b==""){
+            alert("Please enter password");
+            return false;
+        }
+        else if(a!=b){
+            alert("Please enter same password");
+            return false;
+        }
+        else if(a.length<8){
+            alert("password must be greater then 8 charcter");
+            return false;
+        }
+        else if(a==12345678){
+            alert("Password is to easy. Please use a strong password.");
+            return false;
+        }
+        else{
+            return true;
+        }
+
+    }
+     </script>
+
+  
+</body>
+</html>
